@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Abhaya+Libre:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --background-shoes-color: rgb(255, 255, 255, 1);
+  --background-shoesfig-color: rgb(241, 241, 241, 1);
+  --background-btn-color: rgb(246, 246, 246, 1);
+  --background-btn-click: rgb(255, 248, 82, 1);
+  --background-headerfooter: rgba(0, 0, 0, 1);
+  --font-color: rgb(255, 255, 255, 1);
+  --drop-shadow: rgb(0, 0, 0, 0.25);
+  --border-color: rgb(155, 155, 155, 1);
+  --radius: 5px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  border: none;
+  text-decoration: none;
+  line-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  text-align: center;
+  width: 100%;
+  color: rgba(0, 0, 0, 1);
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  max-width: 100vw;
+  justify-content: space-between;
+  height: 73px;
+  background: var(--background-headerfooter);
+  color: var(--font-color);
+  padding: 0 20px;
+  overflow: hidden;
+}
+
+.jd-icon {
+  margin: 0;
+  width: auto;
+}
+.logo {
+  width: 53px;
+  height: 53px;
+}
+.sections {
+  display: flex;
+  justify-content: center;
+  width: auto;
+}
+
+.nav-sections {
+  display: flex;
+  gap: 20px;
+  width: auto;
+}
+
+.nav-sections li {
+  width: auto;
+}
+
+.nav-sections a {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  color: var(--font-color);
+}
+
+.nav-sections a:hover {
+  color: var(--background-btn-click);
+}
+
+.user {
+  display: flex;
+  width: auto;
+}
+
+.user-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.user-actions img {
+  height: 24px;
+  width: 24px;
+}
+
+.jd-image {
+  width: 100%;
+  height: 196px;
+}
+
+form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 98px;
+  position: relative;
+  background-color: var(--background-btn-color);
+}
+
+.hidden {
+  display: none;
+}
+
+select,
+.form-btn {
+  text-align: center;
+  width: 177px;
+  height: 26px;
+  gap: 10px;
+  border: var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: var(--drop-shadow);
+  background-color: var(--font-color);
+}
+main {
+  max-width: 100%px;
+  padding: 0, 20px;
+}
+#shoes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+  padding: 37px;
+  gap: 32px;
+  box-sizing: border-box;
+}
+
+.shoe-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: var(--radius);
+  box-shadow: var(--drop-shadow);
+  max-width: 320px;
+  height: 487px;
+  background-color: var(--background-shoes-color);
+  border: 0.5px solid var(--border-color);
+}
+
+.shoe-container figure {
+  width: 100%;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  background-color: var(--background-shoesfig-color);
+  margin-bottom: 0;
+}
+
+.shoe-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.details {
+  display: block;
+  text-align: left; /* El nombre ocupará toda la línea */
+  width: 90%;
+}
+
+.details p {
+  margin: 0;
+  margin-bottom: 18px;
+  display: block;
+  font-size: 16px;
+}
+
+.details .modelprize {
+  display: flex; /* Flexbox para alinear el modelo y precio en una fila */
+  justify-content: space-between; /* Alineamos el modelo a la izquierda y el precio a la derecha */
+  width: 100%; /* Para asegurarnos de que ocupe todo el ancho disponible */
+}
+
+.details h3 {
+  font-size: 20px;
+  margin: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.details .prize {
+  font-size: 20px;
+  text-align: right;
+  margin-right: 10%;
+}
+
+.shoe-container button {
+  background-color: var(--background-btn-color);
+  padding: 10px 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 24px;
+  margin-top: 10px;
+  width: 90%;
+  box-shadow: var(--drop-shadow);
+  border: 1px solid var(--border-color);
+  margin-bottom: 0px;
+}
+
+.shoe-container button:hover {
+  background-color: var(--background-btn-click);
+}
+
+.Jd-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  height: 352px;
+  background-color: var(--background-headerfooter);
+  padding: 49px 82px;
+  gap: 40px;
+  max-width: 100%;
+}
+
+.Jd-footer > section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--font-color);
+  padding: 22px 15px;
+  gap: 7px;
+  box-sizing: border-box;
+}
+
+footer > section a {
+  color: var(--font-color);
+}
+
+@media (hover: hover) {
+  .nav-sections a:hover {
+    color: var(--background-btn-click);
+  }
+
+  .shoe-container button:hover {
+    background-color: var(--background-btn-click);
+  }
+}
+
+@media (max-width: 768px) {
+  .sections {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-sections {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .user-actions {
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .logo {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+  }
+
+  form {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 0;
+    position: relative;
+  }
+
+  select {
+    width: 90%;
+    max-width: 177px;
+  }
+
+  .nav-sections {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .user-actions {
+    margin-top: 15px;
+    justify-content: center;
+  }
+
+  #shoes {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 1.5rem;
+  }
+
+  .Jd-footer {
+    grid-template-columns: 1fr;
+    height: auto;
+    padding: 30px;
+    position: relative;
+  }
+}
+
+@media (max-width: 480px) {
+  #shoes {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 1rem;
+  }
+
+  .shoe-container {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  form,
+  .Jd-footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 6px;
+  }
+
+  select {
+    height: 22px;
+    font-size: 14px;
+  }
+
+  footer > section {
+    align-items: center;
+  }
+}
+@media (max-width: 390px) {
+  .nav-sections li {
+    font-size: 14px;
+  }
+
+  .user-actions img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .form-btn {
+    width: 140px;
+  }
+}
